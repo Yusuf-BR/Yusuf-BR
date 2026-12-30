@@ -2,11 +2,15 @@
 <p align="center"><img src="assets/status_live.svg" width="100%" alt="Player status: AI and Data Science, based in Tunisia"></p>
 <p align="center"><img src="assets/engineer.svg" width="100%" alt="AI Engineer working across data science, machine learning and generative AI"></p>
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-<p align="center"><a href="https://github.com/Yusuf-BR/Kronos"><img src="assets/kronos.svg" width="100%" alt="KRONOS: multi-agent document intelligence system. Open repository."></a></p>
-<p align="center"><a href="https://github.com/Yusuf-BR/ParaRAG"><img src="assets/pararag.svg" width="100%" alt="ParaRAG: parallel and distributed retrieval. Open repository."></a></p>
-<p align="center"><a href="https://github.com/Yusuf-BR/Graduation-Project"><img src="assets/prospecting.svg" width="100%" alt="Graduation project: AI-powered prospecting optimization, academic prototype. Open repository."></a></p>
+<p align="center"><img src="assets/projects_header.svg" width="100%" alt="Projects"></p>
+<p align="center">
+<a href="https://github.com/Yusuf-BR/Kronos"><img src="assets/project_kronos.svg" width="32%" alt="KRONOS"></a>
+<a href="https://github.com/Yusuf-BR/ParaRAG"><img src="assets/project_pararag.svg" width="32%" alt="ParaRAG"></a>
+<a href="https://github.com/Yusuf-BR/Graduation-Project"><img src="assets/project_prospecting.svg" width="32%" alt="Lead scoring graduation project"></a>
+</p>
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 <p align="center"><img src="assets/domains.svg" width="100%" alt="Technical domains: data science, machine learning, generative AI, AI engineering"></p>
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Tech stack: Python, SQL, machine learning, GenAI, backend and infrastructure tools"></p>
 <p align="center"><img src="assets/mission.svg" width="100%" alt="Open to AI and ML internships and paid remote opportunities"></p>
 <p align="center">
 <a href="https://github.com/Yusuf-BR"><img src="assets/contact_github.svg" width="32%" alt="GitHub"></a>
