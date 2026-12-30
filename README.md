@@ -1,120 +1,29 @@
-\<p align="center">
-&#x20; \<img src="assets/banner.svg" width="100%" alt="Yusuf — Data, Models, Intelligent Systems" />
-\</p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Yusuf: Data. Models. Intelligent Systems."></p>
+<p align="center"><img src="assets/status_live.svg" width="100%" alt="Player status: AI and Data Science, based in Tunisia"></p>
+<p align="center"><img src="assets/engineer.svg" width="100%" alt="AI Engineer working across data science, machine learning and generative AI"></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><a href="https://github.com/Yusuf-BR/Kronos"><img src="assets/kronos.svg" width="100%" alt="KRONOS: multi-agent document intelligence system. Open repository."></a></p>
+<p align="center"><a href="https://github.com/Yusuf-BR/ParaRAG"><img src="assets/pararag.svg" width="100%" alt="ParaRAG: parallel and distributed retrieval. Open repository."></a></p>
+<p align="center"><a href="https://github.com/Yusuf-BR/Graduation-Project"><img src="assets/prospecting.svg" width="100%" alt="Graduation project: AI-powered prospecting optimization, academic prototype. Open repository."></a></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/domains.svg" width="100%" alt="Technical domains: data science, machine learning, generative AI, AI engineering"></p>
+<p align="center"><img src="assets/mission.svg" width="100%" alt="Open to AI and ML internships and paid remote opportunities"></p>
+<p align="center">
+<a href="https://github.com/Yusuf-BR"><img src="assets/contact_github.svg" width="32%" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/youssef-ben-romdhane-baa230337/"><img src="assets/contact_linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="mailto:yusufbr2003@gmail.com"><img src="assets/contact_email.svg" width="32%" alt="Email"></a>
+</p>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="End of transmission"></p>
 
-\<p align="center">
-&#x20; \<img src="assets/status.svg" width="78%" alt="Engineering AI solutions" />
-\</p>
+<details>
+<summary><samp>PLAIN TEXT VERSION</samp></summary>
 
-\<p align="center">
-&#x20; \`DATA SCIENCE\` // \`MACHINE LEARNING\` // \`GENERATIVE AI\` // \`AI ENGINEERING\`
-\</p>
+**Yusuf (Yusuf-BR)**, AI Engineer, Tunisia. Data science, machine learning, generative AI and AI engineering.
 
-\<p align="center">
-&#x20; \<img src="assets/divider.svg" width="100%" alt="" />
-\</p>
+- [KRONOS](https://github.com/Yusuf-BR/Kronos): multi-agent document intelligence system (Python, Neo4j, Qdrant, FastAPI).
+- [ParaRAG](https://github.com/Yusuf-BR/ParaRAG): parallel PDF ingestion and TCP-sharded TF-IDF retrieval, localhost only.
+- [Graduation Project](https://github.com/Yusuf-BR/Graduation-Project): prospecting optimization with calibrated XGBoost and a knowledge assistant. Academic prototype.
 
-\<h2 align="center">01 / PROFILE\</h2>
+Open to AI/ML internships and paid remote opportunities. [LinkedIn](https://www.linkedin.com/in/youssef-ben-romdhane-baa230337/) · [Email](mailto:yusufbr2003@gmail.com)
 
-\<p align="center">
-&#x20; AI Engineer working across \<strong>Data Science, Machine Learning, and AI Systems Engineering\</strong>.
-&#x20; \<br />
-&#x20; I turn data into predictive models and build intelligent applications around them — from experimentation and model evaluation to retrieval architectures, knowledge graphs, and backend systems.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="assets/divider.svg" width="100%" alt="" />
-\</p>
-
-\<h2 align="center">02 / SELECTED SYSTEMS\</h2>
-
-\<table>
-\<tr>
-\<td width="33%" valign="top">
-
-**01 — KRONOS**
-
-**Self-Evolving Knowledge Infrastructure**
-
-A multi-agent document intelligence system that extracts entities, claims, and relationships from documents and organizes them into a connected knowledge base.
-
-`AGENTS` `LLMs` `KNOWLEDGE GRAPHS`
-
-\<p align="center">\<a href="[https://github.com/Yusuf-BR/Kronos](https://github.com/Yusuf-BR/Kronos)">EXPLORE REPOSITORY ↗\</a>\</p>
-
-\</td> \<td width="33%" valign="top">
-
-**02 — ParaRAG**
-
-**Parallel & Distributed RAG**
-
-A PDF retrieval system built around multiprocessing, TCP-based search shards, and parallel keyword retrieval, with optional LLM answer generation.
-
-`DISTRIBUTED SYSTEMS` `RAG` `TCP`
-
-\<p align="center">\<a href="[https://github.com/Yusuf-BR/ParaRAG](https://github.com/Yusuf-BR/ParaRAG)">EXPLORE REPOSITORY ↗\</a>\</p>
-
-\</td> \<td width="33%" valign="top">
-
-**03 — GRADUATION PROJECT**
-
-**AI-Powered Prospecting Optimization**
-
-An academic project combining calibrated XGBoost lead scoring, a knowledge base, and an LLM-powered assistant for prospecting support.
-
-`DATA SCIENCE` `XGBOOST` `ML`
-
-\<p align="center">\<a href="[https://github.com/Yusuf-BR/Graduation-Project](https://github.com/Yusuf-BR/Graduation-Project)">EXPLORE REPOSITORY ↗\</a>\</p>
-
-\</td> \</tr> \</table>
-
-\<p align="center">   \<img src="assets/divider.svg" width="100%" alt="" /> \</p>
-
-\<h2 align="center">03 / TECHNICAL DOMAINS\</h2>
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-**DATA SCIENCE & MACHINE LEARNING**
-
-Data Analysis · Statistical Modeling · Feature Engineering · Predictive Modeling · Model Evaluation
-
-\</td>
-\<td width="50%" valign="top">
-
-**GENERATIVE AI & RETRIEVAL**
-
-LLMs · Retrieval-Augmented Generation · Embeddings · Semantic Search · Knowledge Graphs
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-**AI ENGINEERING & BACKEND**
-
-Multi-Agent Systems · AI Pipelines · API Design · FastAPI · Application Development
-
-\</td>
-\<td width="50%" valign="top">
-
-**TOOLS & INFRASTRUCTURE**
-
-Python · Pandas · NumPy · Scikit-learn · XGBoost · LightGBM · Neo4j · Qdrant · Docker · Git
-
-\</td> \</tr> \</table>
-
-\<p align="center">   \<img src="assets/divider.svg" width="100%" alt="" /> \</p>
-
-\<h2 align="center">04 / CURRENT DIRECTIVE\</h2>
-
-\<p align="center">   Building practical intelligent systems by combining rigorous data work, machine learning, and thoughtful software engineering. \</p>
-
-\<p align="center">   \<img src="assets/divider.svg" width="100%" alt="" /> \</p>
-
-\<h2 align="center">05 / ESTABLISH CONNECTION\</h2>
-
-\<p align="center">   \<a href="[https://github.com/Yusuf-BR](https://github.com/Yusuf-BR)">GITHUB\</a>   \&nbsp; // \&nbsp;   \<a href="[https://www.linkedin.com/in/youssef-ben-romdhane-baa230337/](https://www.linkedin.com/in/youssef-ben-romdhane-baa230337/)">LINKEDIN\</a>   \&nbsp; // \&nbsp;   \<a href="mailto\:yusufbr2003\@gmail.com">EMAIL\</a> \</p>
-
-\<p align="center">   \<img src="assets/footer.svg" width="100%" alt="End of transmission" /> \</p>
+</details>
