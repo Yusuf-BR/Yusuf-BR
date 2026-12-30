@@ -1,76 +1,120 @@
- <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Yusuf profile banner" />
-</p>
+\<p align="center">
+&#x20; \<img src="assets/banner.svg" width="100%" alt="Yusuf — Data, Models, Intelligent Systems" />
+\</p>
 
-<p align="center">
-  <img src="assets/status.svg" width="80%" alt="Profile status" />
-</p>
+\<p align="center">
+&#x20; \<img src="assets/status.svg" width="78%" alt="Engineering AI solutions" />
+\</p>
 
-<h2 align="center">01 / ABOUT ME</h2>
+\<p align="center">
+&#x20; \`DATA SCIENCE\` // \`MACHINE LEARNING\` // \`GENERATIVE AI\` // \`AI ENGINEERING\`
+\</p>
 
-AI Engineer working at the intersection of **Data Science, Machine Learning, and AI Engineering**.
+\<p align="center">
+&#x20; \<img src="assets/divider.svg" width="100%" alt="" />
+\</p>
 
-I build data-driven applications, predictive models, retrieval systems, and intelligent software architectures. My interests span the full journey from data analysis and model development to deploying practical AI systems.
+\<h2 align="center">01 / PROFILE\</h2>
 
-<h2 align="center">02 / SELECTED PROJECTS</h2>
+\<p align="center">
+&#x20; AI Engineer working across \<strong>Data Science, Machine Learning, and AI Systems Engineering\</strong>.
+&#x20; \<br />
+&#x20; I turn data into predictive models and build intelligent applications around them — from experimentation and model evaluation to retrieval architectures, knowledge graphs, and backend systems.
+\</p>
 
-### KRONOS
+\<p align="center">
+&#x20; \<img src="assets/divider.svg" width="100%" alt="" />
+\</p>
 
-**Multi-Agent Document Intelligence & Knowledge Graph**
+\<h2 align="center">02 / SELECTED SYSTEMS\</h2>
 
-A document intelligence system that transforms PDF documents into structured knowledge through extraction, entity resolution, claim analysis, and knowledge graph construction.
+\<table>
+\<tr>
+\<td width="33%" valign="top">
 
-`Python` `LLMs` `Multi-Agent Systems` `Neo4j` `Qdrant`
+**01 — KRONOS**
 
-[View Repository](https://github.com/Yusuf-BR/Kronos)
+**Self-Evolving Knowledge Infrastructure**
 
-### ParaRAG
+A multi-agent document intelligence system that extracts entities, claims, and relationships from documents and organizes them into a connected knowledge base.
 
-**Parallel & Distributed Retrieval-Augmented Generation**
+`AGENTS` `LLMs` `KNOWLEDGE GRAPHS`
 
-A distributed PDF retrieval system using multiprocessing, TCP-based search shards, and parallel retrieval, with optional LLM-powered answer generation.
+\<p align="center">\<a href="[https://github.com/Yusuf-BR/Kronos](https://github.com/Yusuf-BR/Kronos)">EXPLORE REPOSITORY ↗\</a>\</p>
 
-`Python` `Multiprocessing` `TCP` `RAG` `TF-IDF`
+\</td> \<td width="33%" valign="top">
 
-[View Repository](https://github.com/Yusuf-BR/ParaRAG)
+**02 — ParaRAG**
 
-### Graduation Project
+**Parallel & Distributed RAG**
 
-**AI-Powered Model for Prospecting Optimization**
+A PDF retrieval system built around multiprocessing, TCP-based search shards, and parallel keyword retrieval, with optional LLM answer generation.
+
+`DISTRIBUTED SYSTEMS` `RAG` `TCP`
+
+\<p align="center">\<a href="[https://github.com/Yusuf-BR/ParaRAG](https://github.com/Yusuf-BR/ParaRAG)">EXPLORE REPOSITORY ↗\</a>\</p>
+
+\</td> \<td width="33%" valign="top">
+
+**03 — GRADUATION PROJECT**
+
+**AI-Powered Prospecting Optimization**
 
 An academic project combining calibrated XGBoost lead scoring, a knowledge base, and an LLM-powered assistant for prospecting support.
 
-`Python` `Predictive Modeling` `XGBoost` `Machine Learning` `Streamlit`
+`DATA SCIENCE` `XGBOOST` `ML`
 
-[View Repository](https://github.com/Yusuf-BR/Graduation-Project)
+\<p align="center">\<a href="[https://github.com/Yusuf-BR/Graduation-Project](https://github.com/Yusuf-BR/Graduation-Project)">EXPLORE REPOSITORY ↗\</a>\</p>
 
-<h2 align="center">03 / TECHNICAL ARSENAL</h2>
+\</td> \</tr> \</table>
 
-**Data Science & Machine Learning**
+\<p align="center">   \<img src="assets/divider.svg" width="100%" alt="" /> \</p>
+
+\<h2 align="center">03 / TECHNICAL DOMAINS\</h2>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+**DATA SCIENCE & MACHINE LEARNING**
 
 Data Analysis · Statistical Modeling · Feature Engineering · Predictive Modeling · Model Evaluation
 
-**Generative AI & Retrieval**
+\</td>
+\<td width="50%" valign="top">
 
-LLMs · RAG · Embeddings · Semantic Search · Knowledge Graphs · Information Retrieval
+**GENERATIVE AI & RETRIEVAL**
 
-**AI Engineering & Backend**
+LLMs · Retrieval-Augmented Generation · Embeddings · Semantic Search · Knowledge Graphs
 
-Multi-Agent Systems · AI Pipelines · FastAPI · REST APIs · Application Development
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-**Tools & Infrastructure**
+**AI ENGINEERING & BACKEND**
+
+Multi-Agent Systems · AI Pipelines · API Design · FastAPI · Application Development
+
+\</td>
+\<td width="50%" valign="top">
+
+**TOOLS & INFRASTRUCTURE**
 
 Python · Pandas · NumPy · Scikit-learn · XGBoost · LightGBM · Neo4j · Qdrant · Docker · Git
 
-<h2 align="center">04 / CURRENT FOCUS</h2>
+\</td> \</tr> \</table>
 
-Engineering intelligent systems that combine data, machine learning, and modern AI architectures.
+\<p align="center">   \<img src="assets/divider.svg" width="100%" alt="" /> \</p>
 
-<h2 align="center">05 / CONNECT</h2>
+\<h2 align="center">04 / CURRENT DIRECTIVE\</h2>
 
-[GitHub](https://github.com/Yusuf-BR) · [LinkedIn](https://www.linkedin.com/in/youssef-ben-romdhane-baa230337/) · [Email](mailto:yusufbr2003@gmail.com)
+\<p align="center">   Building practical intelligent systems by combining rigorous data work, machine learning, and thoughtful software engineering. \</p>
 
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
-  <img src="assets/footer.svg" width="100%" alt="End of profile" />
-</p>
+\<p align="center">   \<img src="assets/divider.svg" width="100%" alt="" /> \</p>
+
+\<h2 align="center">05 / ESTABLISH CONNECTION\</h2>
+
+\<p align="center">   \<a href="[https://github.com/Yusuf-BR](https://github.com/Yusuf-BR)">GITHUB\</a>   \&nbsp; // \&nbsp;   \<a href="[https://www.linkedin.com/in/youssef-ben-romdhane-baa230337/](https://www.linkedin.com/in/youssef-ben-romdhane-baa230337/)">LINKEDIN\</a>   \&nbsp; // \&nbsp;   \<a href="mailto\:yusufbr2003\@gmail.com">EMAIL\</a> \</p>
+
+\<p align="center">   \<img src="assets/footer.svg" width="100%" alt="End of transmission" /> \</p>
